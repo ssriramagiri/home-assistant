@@ -1,0 +1,21 @@
+# Secrets - never commit
+config/secrets.yaml
+
+# HA runtime / database files
+config/home-assistant_v2.db
+config/home-assistant_v2.db-shm
+config/home-assistant_v2.db-wal
+config/home-assistant.log
+config/home-assistant.log.*
+config/.storage/
+config/deps/
+config/tts/
+hass.log
+matter-server.log
+matter-data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
